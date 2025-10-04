@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistani Food Cards</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+    }
+
+    .container {
+      width: 90%;
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      position: relative;
+      height: 250px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: flex-end;
+      background-size: cover;
+      background-position: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card-content {
+      width: 100%;
+      padding: 15px;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      text-align: center;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .card-content p {
+      margin: 5px 0 0;
+      font-size: 16px;
+      font-weight: bold;
+      color: #ffd700;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card" style="background-image: url('chicken-qourma.jpg');">
+      <div class="card-content">
+        <h3>🍲 Chicken Qourma</h3>
+        <p>Rs. 1200 / 1 Kg</p>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('biryani.jpg');">
+      <div class="card-content">
+        <h3>🍛 Chicken Biryani</h3>
+        <p>Rs. 1000 / 1 Kg</p>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('nihari.jpg');">
+      <div class="card-content">
+        <h3>🥘 Beef Nihari</h3>
+        <p>Rs. 1400 / 1 Kg</p>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('haleem.jpg');">
+      <div class="card-content">
+        <h3>🍲 Haleem</h3>
+        <p>Rs. 800 / 1 Kg</p>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('karahi.jpg');">
+      <div class="card-content">
+        <h3>🍗 Chicken Karahi</h3>
+        <p>Rs. 1300 / 1 Kg</p>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('pulao.jpg');">
+      <div class="card-content">
+        <h3>🍚 Yakhni Pulao</h3>
+        <p>Rs. 900 / 1 Kg</p>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('seekh-kabab.jpg');">
+      <div class="card-content">
+        <h3>🥩 Seekh Kabab</h3>
+        <p>Rs. 1500 / 1 Kg</p>
+      </div>
+    </div>
+
+    <div class="card" style="background-image: url('paye.jpg');">
+      <div class="card-content">
+        <h3>🍖 Beef Paye</h3>
+        <p>Rs. 1600 / 1 Kg</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

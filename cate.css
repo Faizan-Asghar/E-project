@@ -1,0 +1,122 @@
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-section video {
+  position: absolute; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative; 
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 0 15px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #FFD700;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+}
+
+.btn-gold {
+  background: #FFD700;
+  border: none;
+  color: #000;
+  padding: 10px 25px;
+  font-weight: 600;
+  border-radius: 30px;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  background: #e6c200;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
+
+.object-fit-cover {
+  object-fit: cover;
+  height: 100%;
+}
+.text-gold {
+  color: #FFD700;
+}
+.occasion h2 {
+  text-align: center;
+  font-weight: 700;
+  margin: 50px 0 30px;
+  color: #333;
+}
+.card {
+  border: none;
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+.card-body h3 {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.heig {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: .5rem;
+}
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
+.occasion h2 {
+  text-align: center;            
+  font-weight: 700;
+  margin: 50px 0 30px;
+  color: #fff;                  
+  font-family: 'Sansita Swashed', cursive; 
+  font-size: 2rem;
+}
+.text-gold {
+  font-family: 'Sansita Swashed', cursive;
+  color: #853b0a; 
+}
